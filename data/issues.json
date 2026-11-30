@@ -4,6 +4,107 @@
   "timezone": "UTC",
   "issues": [
     {
+      "date": "2026-11-30",
+      "title": "AI 与企业级智能体日报｜2026 年 11 月 30 日",
+      "status": "published",
+      "contentFormat": "inline-reading-v1",
+      "coverage": "北京时间 11 月 29 日 08:00 至 11 月 30 日 08:00（结束时刻不包含）。定向查阅公开镜像与一手资料，选出 2 条窗口内 X 动态，不代表完整覆盖 X。",
+      "windowStart": "2026-11-29T00:00:00Z",
+      "windowEnd": "2026-11-30T00:00:00Z",
+      "items": [
+        {
+          "id": "agent-context-handoffs",
+          "category": "Enterprise Agentic AI",
+          "title": "多智能体要不要再加一层？先看交接丢不丢信息",
+          "summary": "工业聚在 X 用模型、执行循环和上下文解释智能体分层：父智能体可以调用子智能体，但多一层也多一次上下文交接。",
+          "whyItMatters": "企业需要验证交接成本，而非把智能体数量视为能力指标。",
+          "caveat": "本条是窗口内工程观点，不是产品发布或对照实验；Anthropic 的案例是较早的特定搜索场景，不能外推。帖文见公开镜像，X 原帖直连返回 403。",
+          "sourcePublishedDate": "2026-11-29",
+          "sourcePublishedAt": "2026-11-29T14:17:10.928Z",
+          "timestampBasis": "snowflake_id_derived",
+          "eventDate": "2026-11-29",
+          "verifiedAt": "2026-11-30T00:04:30Z",
+          "verification": "x-mirror",
+          "xPostUrl": "https://x.com/guyingjie129/status/2127044201766625346",
+          "engagement": null,
+          "sources": [
+            {
+              "label": "宝玉公开镜像主页（显示工业聚原帖）",
+              "url": "https://teapaw.org/dotey",
+              "type": "mirror"
+            },
+            {
+              "label": "Anthropic：多智能体研究系统工程报告（2025 年 6 月）",
+              "url": "https://www.anthropic.com/research/multi-agent-research-system",
+              "type": "official"
+            }
+          ],
+          "reading": {
+            "background": [
+              "将任务拆成几个智能体，可以并行翻不同的资料，但负责汇总的人不能只拿到几句无法核查的结论。"
+            ],
+            "sourceSummary": [
+              "北京时间 11 月 29 日 22:17 发帖（由帖文 ID 推算）。作者把子智能体视为父智能体可调用的上下文来源，认为分层有价值的前提是每个智能体仍获得完成任务所需的信息。[1] Anthropic 早期工程报告也明确区分可独立并行的检索任务和强耦合任务；该报告不是对本帖观点的通用验证。[2]"
+            ],
+            "commentary": [
+              "同一份企业任务先用单智能体跑基线，再拆分。比较端到端验收率、复核分钟数和总词元；让接手者能追到证据、版本和未解事项。某一环节高度共享上下文时，保留单一负责流程可能比增加协调层更划算。"
+            ],
+            "updatedAt": "2026-11-30T00:04:30Z"
+          }
+        },
+        {
+          "id": "kandinsky-image-sr-local",
+          "category": "开源模型",
+          "title": "Kandinsky ImageSR 2.0：开源超分工具让图更清晰，但不还原证据",
+          "summary": "宝玉分享本地跑图体验；Kandinsky Lab 模型卡确认同一套权重支持宽高各 2 倍或 4 倍放大，不必输入文字提示。",
+          "whyItMatters": "适合社交配图二次加工；档案、合同和质检图片仍须以未经生成式处理的原图为准。",
+          "caveat": "宝玉提到的文件体积和显存是个人配置，不是通用门槛；放大出来的字、纹理或五官不能视为原始细节。帖文见公开镜像，X 原帖直连返回 403。",
+          "sourcePublishedDate": "2026-11-29",
+          "sourcePublishedAt": "2026-11-29T23:09:26.363Z",
+          "timestampBasis": "snowflake_id_derived",
+          "eventDate": "2026-11-24",
+          "verifiedAt": "2026-11-30T00:04:30Z",
+          "verification": "x-mirror",
+          "xPostUrl": "https://x.com/dotey/status/2127178148689109172",
+          "engagement": null,
+          "sources": [
+            {
+              "label": "宝玉公开镜像主页（显示本地体验帖）",
+              "url": "https://teapaw.org/dotey",
+              "type": "mirror"
+            },
+            {
+              "label": "Kandinsky Lab 官方模型卡",
+              "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+              "type": "official"
+            },
+            {
+              "label": "官方模型仓库元数据",
+              "url": "https://huggingface.co/api/models/kandinskylab/Kandinsky-ImageSR-2.0",
+              "type": "official"
+            }
+          ],
+          "reading": {
+            "background": [
+              "超分模型不是把像素简单拉大，而是根据周围图像推测新增细节。看起来更像真的，不代表补出的信息原来就在照片里。"
+            ],
+            "sourceSummary": [
+              "北京时间 11 月 30 日 07:09，宝玉发表本地体验（时间由帖文 ID 推算）。[1] 官方模型仓库创建于 11 月 24 日，不等同于确认首发时刻；本条报道的是窗口内使用分享，不是新品再次发布。模型卡说明同一套权重支持 2 倍和 4 倍，图像以重叠小块处理，再将结果拼合；其性能测试使用 H100，不能替代本地测试。[2][3]"
+            ],
+            "commentary": [
+              "做封面时，可以把它和普通插值并排比较文字边缘和纹理。发布老照片时保留档案原页，生成式增强版另标处理，不用它去认人、辨章或定位。"
+            ],
+            "updatedAt": "2026-11-30T00:04:30Z"
+          }
+        }
+      ],
+      "trends": {
+        "status": "unavailable",
+        "reason": "缺少同一采样范围、相同指标和至少两个可比时间点，不计算增速或公布热度排名。",
+        "items": []
+      }
+    },
+    {
       "date": "2026-11-19",
       "title": "AI 与企业级智能体日报｜2026 年 11 月 19 日",
       "status": "published",

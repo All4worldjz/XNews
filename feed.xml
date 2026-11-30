@@ -6,7 +6,23 @@
     <description>XNews 编辑精选，非 X 全站热榜。区分 X 原帖核验、镜像线索与官方来源；来源日期与简报日期分别标注。</description>
     <language>zh-CN</language>
     <atom:link href="https://all4worldjz.github.io/XNews/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 19 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>多智能体要不要再加一层？先看交接丢不丢信息</title>
+      <link>https://all4worldjz.github.io/XNews/?date=2026-11-30#agent-context-handoffs</link>
+      <description>&lt;p&gt;X 镜像记录 · 原帖未直连核验&lt;/p&gt;&lt;p&gt;北京时间 11 月 29 日 08:00 至 11 月 30 日 08:00（结束时刻不包含）。定向查阅公开镜像与一手资料，选出 2 条窗口内 X 动态，不代表完整覆盖 X。&lt;/p&gt;&lt;p&gt;工业聚在 X 用模型、执行循环和上下文解释智能体分层：父智能体可以调用子智能体，但多一层也多一次上下文交接。&lt;/p&gt;&lt;p&gt;企业需要验证交接成本，而非把智能体数量视为能力指标。&lt;/p&gt;&lt;p&gt;本条是窗口内工程观点，不是产品发布或对照实验；Anthropic 的案例是较早的特定搜索场景，不能外推。帖文见公开镜像，X 原帖直连返回 403。&lt;/p&gt;&lt;p&gt;简报发布日期：2026-11-30（UTC，日期精度）&lt;/p&gt;&lt;p&gt;来源发布日期：2026-11-29&lt;/p&gt;&lt;p&gt;事件日期：2026-11-29&lt;/p&gt;&lt;p&gt;核验时间：2026-11-30T00:04:30Z&lt;/p&gt;&lt;p&gt;依据下方署名来源独立整理，非逐字全文转载。背景帮助理解；解读为 XNews 观点，不代表原作者结论。&lt;/p&gt;&lt;h2&gt;先看懂背景&lt;/h2&gt;&lt;p&gt;将任务拆成几个智能体，可以并行翻不同的资料，但负责汇总的人不能只拿到几句无法核查的结论。&lt;/p&gt;&lt;h2&gt;原文要点 · 中文整理&lt;/h2&gt;&lt;p&gt;北京时间 11 月 29 日 22:17 发帖（由帖文 ID 推算）。作者把子智能体视为父智能体可调用的上下文来源，认为分层有价值的前提是每个智能体仍获得完成任务所需的信息。[1] Anthropic 早期工程报告也明确区分可独立并行的检索任务和强耦合任务；该报告不是对本帖观点的通用验证。[2]&lt;/p&gt;&lt;h2&gt;XNews 解读&lt;/h2&gt;&lt;p&gt;同一份企业任务先用单智能体跑基线，再拆分。比较端到端验收率、复核分钟数和总词元；让接手者能追到证据、版本和未解事项。某一环节高度共享上下文时，保留单一负责流程可能比增加协调层更划算。&lt;/p&gt;&lt;p&gt;正文整理更新：2026-11-30T00:04:30Z&lt;/p&gt;&lt;p&gt;来源 [1]：&lt;a href="https://teapaw.org/dotey"&gt;宝玉公开镜像主页（显示工业聚原帖）&lt;/a&gt;&lt;/p&gt;&lt;p&gt;来源 [2]：&lt;a href="https://www.anthropic.com/research/multi-agent-research-system"&gt;Anthropic：多智能体研究系统工程报告（2025 年 6 月）&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://x.com/guyingjie129/status/2127044201766625346"&gt;X 原帖链接（未直连核验）&lt;/a&gt; · 互动数据：未获取&lt;/p&gt;</description>
+      <category>Enterprise Agentic AI</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://all4worldjz.github.io/XNews/?date=2026-11-30#agent-context-handoffs</guid>
+    </item>
+    <item>
+      <title>Kandinsky ImageSR 2.0：开源超分工具让图更清晰，但不还原证据</title>
+      <link>https://all4worldjz.github.io/XNews/?date=2026-11-30#kandinsky-image-sr-local</link>
+      <description>&lt;p&gt;X 镜像记录 · 原帖未直连核验&lt;/p&gt;&lt;p&gt;北京时间 11 月 29 日 08:00 至 11 月 30 日 08:00（结束时刻不包含）。定向查阅公开镜像与一手资料，选出 2 条窗口内 X 动态，不代表完整覆盖 X。&lt;/p&gt;&lt;p&gt;宝玉分享本地跑图体验；Kandinsky Lab 模型卡确认同一套权重支持宽高各 2 倍或 4 倍放大，不必输入文字提示。&lt;/p&gt;&lt;p&gt;适合社交配图二次加工；档案、合同和质检图片仍须以未经生成式处理的原图为准。&lt;/p&gt;&lt;p&gt;宝玉提到的文件体积和显存是个人配置，不是通用门槛；放大出来的字、纹理或五官不能视为原始细节。帖文见公开镜像，X 原帖直连返回 403。&lt;/p&gt;&lt;p&gt;简报发布日期：2026-11-30（UTC，日期精度）&lt;/p&gt;&lt;p&gt;来源发布日期：2026-11-29&lt;/p&gt;&lt;p&gt;事件日期：2026-11-24&lt;/p&gt;&lt;p&gt;核验时间：2026-11-30T00:04:30Z&lt;/p&gt;&lt;p&gt;依据下方署名来源独立整理，非逐字全文转载。背景帮助理解；解读为 XNews 观点，不代表原作者结论。&lt;/p&gt;&lt;h2&gt;先看懂背景&lt;/h2&gt;&lt;p&gt;超分模型不是把像素简单拉大，而是根据周围图像推测新增细节。看起来更像真的，不代表补出的信息原来就在照片里。&lt;/p&gt;&lt;h2&gt;原文要点 · 中文整理&lt;/h2&gt;&lt;p&gt;北京时间 11 月 30 日 07:09，宝玉发表本地体验（时间由帖文 ID 推算）。[1] 官方模型仓库创建于 11 月 24 日，不等同于确认首发时刻；本条报道的是窗口内使用分享，不是新品再次发布。模型卡说明同一套权重支持 2 倍和 4 倍，图像以重叠小块处理，再将结果拼合；其性能测试使用 H100，不能替代本地测试。[2][3]&lt;/p&gt;&lt;h2&gt;XNews 解读&lt;/h2&gt;&lt;p&gt;做封面时，可以把它和普通插值并排比较文字边缘和纹理。发布老照片时保留档案原页，生成式增强版另标处理，不用它去认人、辨章或定位。&lt;/p&gt;&lt;p&gt;正文整理更新：2026-11-30T00:04:30Z&lt;/p&gt;&lt;p&gt;来源 [1]：&lt;a href="https://teapaw.org/dotey"&gt;宝玉公开镜像主页（显示本地体验帖）&lt;/a&gt;&lt;/p&gt;&lt;p&gt;来源 [2]：&lt;a href="https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"&gt;Kandinsky Lab 官方模型卡&lt;/a&gt;&lt;/p&gt;&lt;p&gt;来源 [3]：&lt;a href="https://huggingface.co/api/models/kandinskylab/Kandinsky-ImageSR-2.0"&gt;官方模型仓库元数据&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://x.com/dotey/status/2127178148689109172"&gt;X 原帖链接（未直连核验）&lt;/a&gt; · 互动数据：未获取&lt;/p&gt;</description>
+      <category>开源模型</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://all4worldjz.github.io/XNews/?date=2026-11-30#kandinsky-image-sr-local</guid>
+    </item>
     <item>
       <title>Gemini 4 Neon 发布：应评估模型分工之后的任务总成本</title>
       <link>https://all4worldjz.github.io/XNews/?date=2026-11-19#gemini-4-neon</link>
