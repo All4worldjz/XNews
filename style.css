@@ -115,7 +115,8 @@ html{scroll-padding-top:0}
 
 /* The morning desk prioritizes live editions and the reading queue over decoration. */
 .morning-desk{--paper:#f6f5ee;--ink:#172c23;--muted:#526258;--line:#cdd6c9;--red:#244e3c}
-.morning-desk .site-header{min-height:66px;height:auto;background:#132d23}
+.morning-desk .site-header{min-height:66px;height:auto;background:#132d23;color:#f6f8ee}
+.morning-desk .site-header nav,.morning-desk .site-header .rss-nav{color:#e0eadf}
 .morning-desk .site-header .brand-icon{background:#cae893;color:#172c23}
 .morning-desk .site-header .brand-sub{color:#b9cdbe}
 .desk{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr);margin:30px 0 24px;overflow:hidden;border-radius:17px;background:#142e24;color:#f9fcf7}
