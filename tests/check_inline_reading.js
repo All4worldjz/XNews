@@ -5,6 +5,8 @@ const vm = require('node:vm');
 const path = require('node:path');
 const data = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/issues.json'), 'utf8'));
 const issue = data.issues[0];
+const execIssue = data.issues.find(i => i.items.length === 1 && i.items[0].id === 'executive-briefing');
+issue.items = issue.items.filter(i => i.id !== 'executive-briefing');
 const item = issue.items[0];
 item.reading = {background: ['背景 needle_background'], sourceSummary: ['正文 needle_summary <script>alert(1)</script>'], commentary: ['观点 needle_commentary'], updatedAt: '2026-11-07T11:00:00Z'};
 let fetchRequest;
@@ -13,13 +15,17 @@ function node(id) {
   if (!nodes.has(id)) nodes.set(id, {value: id === 'category' ? 'all' : '', innerHTML: '', textContent: '', events: {}, addEventListener(type, fn) {this.events[type] = fn;}, querySelectorAll() {return [];}, scrollIntoView() {this.scrolled = true;}});
   return nodes.get(id);
 }
-const context = {document: {getElementById: node}, URL, URLSearchParams, location: {href: 'https://example.org/XNews/', search: '', hash: ''}, history: {pushState() {}}, window: {events: {}, addEventListener(type, fn) {this.events[type] = fn;}}, fetch: async (url, options) => {fetchRequest = {url, options}; return {ok: true, json: async () => data};}, navigator: {}};
+const context = {document: {getElementById: node}, URL, URLSearchParams, Date: class extends Date { constructor(...a) { super(...(a.length ? a : ['2026-11-30T00:01:00Z'])); } }, location: {href: 'https://example.org/XNews/', search: '', hash: ''}, history: {pushState() {}}, window: {events: {}, addEventListener(type, fn) {this.events[type] = fn;}}, fetch: async (url, options) => {fetchRequest = {url, options}; return {ok: true, json: async () => data};}, navigator: {}};
 vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../app.js'), 'utf8'), context);
 setImmediate(() => {
   assert.equal(fetchRequest.options?.cache, 'no-cache', 'news data must revalidate after deployment');
-  assert.ok(fetchRequest.url.includes('v=reading-experience-v3'), 'new data format needs a fresh cache key');
+  assert.ok(fetchRequest.url.includes('v=morning-desk-v1'), 'new data format needs a fresh cache key');
+  assert.match(node('desk-date').textContent, /2026.*11.*30/, 'desk date is Beijing today');
+  assert.match(node('desk-status').innerHTML, /高管简报[\s\S]*今日未到站/, 'older executive edition is not the current edition');
+  assert.match(node('desk-status').innerHTML, /AI 日报[\s\S]*今日已到站/, 'same-day AI edition is delivered');
+  assert.match(node('edition-links').innerHTML, /agent-context-handoffs/, 'real issue stories in reading queue');
   const index = fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8');
-  assert.ok(index.includes('app.js?v=reading-experience-v3'), 'new renderer needs a fresh cache key');
+  assert.ok(index.includes('app.js?v=morning-desk-v1'), 'new renderer needs a fresh cache key');
   const html = node('articles').innerHTML;
   assert.ok(html.includes('先看懂背景'), 'background must render inside the card');
   assert.ok(html.includes('原文要点 · 中文整理'), 'source summary must render inside the card');
@@ -65,5 +71,13 @@ setImmediate(() => {
   context.window.events.popstate();
   assert.equal(node('search').value, '', 'Forward across editions also clears search');
   assert.ok(node('result-count').textContent.startsWith(data.issues[1].items.length + ' 条'));
+  context.location.search = '?date=' + execIssue.date;
+  context.window.events.popstate();
+  assert.match(node('desk-status').innerHTML, /高管简报[\s\S]*本期已发布/, 'archive shows its own executive delivery');
+  assert.match(node('desk-status').innerHTML, /AI 日报[\s\S]*本期未发布/, 'executive-only edition does not count as AI');
+  node('region').value = '不存在地区';
+  node('region').events.change();
+  assert.match(node('articles').innerHTML, /没有符合条件/, 'region with no matches yields explicit empty state');
+  assert.ok(index.includes('id="desk-status"') && index.includes('id="region"'), 'desk controls must exist in shipped page');
   console.log('PASS: inline reading, escaping, searching and reset');
 });

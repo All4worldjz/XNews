@@ -112,3 +112,53 @@ footer.wrap{padding-top:24px}
 html{scroll-padding-top:0}
 @media(max-height:500px){.site-header{position:relative}}
 @media(max-height:500px){[id],.news-card,.article-body section{scroll-margin-top:16px}}
+
+/* The morning desk prioritizes live editions and the reading queue over decoration. */
+.morning-desk{--paper:#f6f5ee;--ink:#172c23;--muted:#526258;--line:#cdd6c9;--red:#244e3c}
+.morning-desk .site-header{min-height:66px;height:auto;background:#132d23}
+.morning-desk .site-header .brand-icon{background:#cae893;color:#172c23}
+.morning-desk .site-header .brand-sub{color:#b9cdbe}
+.desk{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr);margin:30px 0 24px;overflow:hidden;border-radius:17px;background:#142e24;color:#f9fcf7}
+.desk-masthead{position:relative;isolation:isolate;overflow:hidden;padding:26px 36px 30px;background:linear-gradient(115deg,#142e24 30%,#264638)}
+.desk-masthead::after{content:"";position:absolute;inset:-70px -105px -80px 45%;z-index:-1;opacity:.45;transform:rotate(-17deg);background:repeating-radial-gradient(ellipse at 100% 45%,transparent 0 16px,#91b89736 17px,transparent 18px 30px);mask-image:linear-gradient(90deg,transparent,#000 40%)}
+.desk-kicker,.desk-service-head{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#bed1c3;font-size:12px}
+.desk-kicker>span:first-child{letter-spacing:.14em;font-size:10px;font-weight:700}
+.desk-kicker>span:first-child::before{content:"";display:inline-block;width:7px;height:7px;margin-right:8px;border-radius:50%;background:#cae893}
+.desk h1{font-family:var(--serif);font-size:clamp(37px,5.3vw,67px);letter-spacing:-.045em;line-height:1.17;margin:22px 0 7px}
+.desk h1 em{font-family:inherit;font-style:normal;color:#cbe998;white-space:nowrap}
+.desk p{margin:0;color:#c7d9cb}
+.desk-service{background:#1d3b30;padding:24px 25px 19px;border-left:1px solid #65807055}
+.desk-service-head{padding-bottom:6px;border-bottom:1px solid #567065}
+.desk-service-head a,.arrival a{display:inline-flex;align-items:center;min-height:40px;color:#e0f4bf;font-size:13px;text-underline-offset:4px;white-space:nowrap}
+.arrival{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:55px;border-bottom:1px solid #567065}
+.arrival:last-child{border-bottom:0}
+.arrival>div{display:flex;flex-wrap:wrap;align-items:center;gap:5px 9px}
+.arrival strong{font-size:15px}
+.arrival small{font-size:11px;line-height:1.4;padding:3px 6px;border-radius:4px;white-space:nowrap}
+.arrived{background:#cbe998;color:#20351b}.waiting{background:#f6e5ad;color:#4e3b12}
+.morning-desk .edition-index{margin-top:0;border:1px solid var(--line);box-shadow:none}
+#desk-queue-label{font-size:13px;color:var(--muted);margin:4px 0 0}
+.queue-note{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--muted);font-size:13px;line-height:1.65;margin-top:4px}
+.morning-desk .edition-index ol{align-items:stretch}
+.morning-desk .edition-index li a{align-items:start;min-height:56px;height:100%}
+.morning-desk .reading-strip{padding-bottom:16px}
+.morning-desk .trends summary{cursor:pointer;font-weight:700}
+.morning-desk .trends h2{font-size:23px}
+.morning-desk .category-label{min-width:0}
+.morning-desk .category-label select{max-width:200px}
+.morning-desk #archive-list{max-height:24rem;overflow:auto;scrollbar-color:#789685 transparent}
+@media(max-width:700px){
+ .morning-desk .site-header{min-height:94px}
+ .desk{display:block;margin:16px 0;border-radius:12px}
+ .desk-masthead{padding:15px 18px 17px}
+ .desk h1{font-size:38px;margin-top:11px}
+ .desk p{font-size:13px}
+ .desk-service{padding:3px 18px 5px;border-left:0;border-top:1px solid #65807055}
+ .desk-service-head{padding-bottom:0}
+ .arrival{min-height:46px}
+ .morning-desk .edition-index{padding-left:16px;padding-right:16px}
+ .morning-desk .search{flex-basis:100%}
+ .morning-desk .category-label select{max-width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.desk,.morning-desk .toolbar{display:none}}
