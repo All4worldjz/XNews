@@ -11,8 +11,8 @@
     return `<div class="inline-reading"><p class="reading-note">依据下方署名来源独立整理，非逐字全文转载。背景帮助理解；解读为 XNews 观点，不代表原作者结论。</p>${sections}<p class="reading-updated">正文整理更新：<time datetime="${escape(reading.updatedAt)}">${escape(reading.updatedAt)}</time></p></div>`;
   }
   let data, selected, explicitDate = false;
-  const beijingDate = () => {
-    const values = Object.fromEntries(new Intl.DateTimeFormat('en', { timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).map(p => [p.type, p.value]));
+  const singaporeDate = () => {
+    const values = Object.fromEntries(new Intl.DateTimeFormat('en', { timeZone: 'Asia/Singapore', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).map(p => [p.type, p.value]));
     return `${values.year}-${values.month}-${values.day}`;
   };
   const isExecutive = item => item.id === 'executive-briefing';
@@ -22,7 +22,7 @@
     const head = selected !== today && !explicitDate && issue === data.issues[0] ? today : selected;
     const target = data.issues.find(i => i.date === head && published(i));
     const streams = [['高管简报', isExecutive], ['AI 日报', isAI]];
-    $('desk-date').textContent = `${head.replaceAll('-', '.')} · 北京时间`;
+    $('desk-date').textContent = `${head.replaceAll('-', '.')} · 新加坡时间`;
     $('desk-status').innerHTML = streams.map(([label, matches]) => {
       const items = target?.items.filter(matches) || [];
       const earlier = data.issues.find(i => i.date < head && published(i) && i.items.some(matches));
@@ -65,7 +65,7 @@
     $('older-issue').disabled = position === data.issues.length - 1;
     $('newer-issue').onclick = () => position > 0 && selectIssue(data.issues[position - 1].date);
     $('older-issue').onclick = () => position < data.issues.length - 1 && selectIssue(data.issues[position + 1].date);
-    arrivals(issue, beijingDate());
+    arrivals(issue, singaporeDate());
     $('edition-links').innerHTML = readingQueue(issue) || '<li>本期无条目。</li>';
     $('edition-links').querySelectorAll('[data-jump]').forEach(link => link.addEventListener('click', () => {
       if ($('search').value || $('category').value !== 'all' || $('region').value !== 'all') {
@@ -114,7 +114,7 @@
     selected = requested;
     if (data) render();
   });
-  fetch('./data/issues.json?v=morning-desk-v1', {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error('读取失败'); return r.json(); }).then(value => { if (!Array.isArray(value.issues)) throw new Error('数据格式错误'); data = {...value, issues: [...value.issues].sort((a,b) => b.date.localeCompare(a.date))}; selected = new URLSearchParams(location.search).get('date'); explicitDate = Boolean(selected); render(); if (location.hash) { try { document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView(); } catch { /* malformed fragment */ } } }).catch(() => { $('result-count').textContent = '内容暂时无法读取'; $('desk-status').textContent = '无法核对到站状态'; $('edition-links').innerHTML = '<li>目录暂时无法读取，请稍后刷新或使用 RSS。</li>'; $('articles').innerHTML = '<p class="empty">未能加载日报数据。请通过本地 HTTP 预览打开，或稍后刷新重试。</p>'; });
+  fetch('./data/issues.json?v=reference-editorial-v2', {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error('读取失败'); return r.json(); }).then(value => { if (!Array.isArray(value.issues)) throw new Error('数据格式错误'); data = {...value, issues: [...value.issues].sort((a,b) => b.date.localeCompare(a.date))}; selected = new URLSearchParams(location.search).get('date'); explicitDate = Boolean(selected); render(); if (location.hash) { try { document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView(); } catch { /* malformed fragment */ } } }).catch(() => { $('result-count').textContent = '内容暂时无法读取'; $('desk-status').textContent = '无法核对到站状态'; $('edition-links').innerHTML = '<li>目录暂时无法读取，请稍后刷新或使用 RSS。</li>'; $('articles').innerHTML = '<p class="empty">未能加载日报数据。请通过本地 HTTP 预览打开，或稍后刷新重试。</p>'; });
 })();
 
 // A normal feed link remains available when clipboard permission is unavailable.

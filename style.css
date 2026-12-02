@@ -163,3 +163,111 @@ html{scroll-padding-top:0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.desk,.morning-desk .toolbar{display:none}}
+
+/* Editorial palette from CC's reference. Keep the daily desk compact. */
+.morning-desk,.article-page {
+ --paper:#f2ebdc;--paper-2:#e6dcc4;--ink:#16140f;--red:#a32929;--red-dark:#7a1c1c;
+ --gold:#b8862a;--line:#cdbfa5;--muted:#665c49;--editorial-blue:#2a4560;
+ --serif:"Noto Serif SC","Source Han Serif SC","Source Han Serif CN","Songti SC",STSong,SimSun,Georgia,serif;
+ --editorial-sans:"Noto Sans SC","PingFang SC","Microsoft YaHei","Hiragino Sans GB","Source Han Sans SC",sans-serif;
+ --editorial-mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+ font-family:var(--editorial-sans);
+}
+.morning-desk .site-header,.article-page .site-header{background:var(--ink);color:var(--paper)}
+.morning-desk .site-header nav,.morning-desk .site-header .rss-nav,
+.morning-desk .site-header .brand-sub,.article-page .site-header nav{color:#e6dcc4}
+.morning-desk .site-header .brand-icon,.article-page .site-header .brand-icon{background:var(--red);color:var(--paper)}
+.morning-desk .desk{background:var(--ink);color:var(--paper);border-radius:6px}
+.morning-desk .desk-masthead{background:radial-gradient(ellipse at 22% 8%,#a329294a,transparent 64%),radial-gradient(ellipse at 90% 100%,#b8862a25,transparent 56%),var(--ink)}
+.morning-desk .desk-masthead::after{content:none}
+.morning-desk .desk-kicker,.morning-desk .desk-service-head{color:#e6dcc4}
+.morning-desk .desk-kicker{font-family:var(--editorial-mono)}
+.morning-desk .desk-kicker>span:first-child::before{background:#e4ba71}
+.morning-desk .desk h1{font-weight:900;letter-spacing:-.02em}
+.morning-desk .desk h1 em{color:#f08d83}
+.morning-desk .desk p{color:#e6dcc4}
+.morning-desk .desk-service{background:#211b14;border-color:#5b4a36}
+.morning-desk .desk-service-head,.morning-desk .arrival{border-color:#5b4a36}
+.morning-desk .desk-service-head a,.morning-desk .arrival a{color:#f0cc89}
+.morning-desk .arrived{background:#e6dcc4;color:var(--ink)}
+.morning-desk .waiting{background:#f6e5ad;color:#4e3b12}
+.morning-desk .edition-index{background:#f7f1e6;border-top:3px solid var(--ink);border-radius:2px}
+.morning-desk .index-number{font-family:var(--editorial-mono);color:var(--red-dark)}
+.morning-desk .edition-index li a:hover,.morning-desk .edition-index li a:focus-visible{background:var(--paper-2)}
+.morning-desk .news-card{background:#faf5e9;border-color:var(--line)}
+.morning-desk .news-card h3{font-family:var(--serif);color:var(--ink);line-height:1.4}
+.morning-desk .inline-reading p{line-height:1.9}
+.morning-desk .reading-section h4{color:var(--red-dark)}
+.morning-desk .source-row a,.morning-desk .x-status a{color:var(--editorial-blue);text-decoration:underline;text-underline-offset:.2em}
+.morning-desk #archive-list{scrollbar-color:#9b8060 transparent}
+@media(max-width:700px){
+ .morning-desk .desk{margin:10px 0 12px}
+ .morning-desk .desk-masthead{padding:11px 15px 12px}
+ .morning-desk .desk-kicker{flex-wrap:wrap}
+ .morning-desk .desk h1{font-size:clamp(29px,8vw,38px);margin:6px 0 3px}
+ .morning-desk .desk-service{padding:0 15px 2px}
+ .morning-desk .desk-service-head a,.morning-desk .arrival a{min-height:44px}
+ .morning-desk .arrival{min-height:44px}
+ .morning-desk .edition-index{padding-top:12px}
+ .morning-desk .mobile-dock{background:#f2ebdcf5}
+ .morning-desk .mobile-dock a:hover,.morning-desk .mobile-dock a:focus-visible{background:var(--paper-2)}
+}
+
+/* Daily reading polish: restrained print hierarchy, generous prose, clear links. */
+.morning-desk,.article-page {
+ --reading-ink:#262119;--reading-muted:#6a5947;--reading-sheet:#fbf7ee;
+ --reading-accent:#7a1c1c;--reading-link:#2a4560;--reading-rule:#d5c7ac;
+}
+.morning-desk main.wrap{max-width:1220px}
+.morning-desk .desk{border:1px solid #514031;box-shadow:0 6px 16px #16140f12;background:#211911}
+.morning-desk .desk-service{background:#211911}
+.morning-desk .desk-service-head a,.morning-desk .arrival a{color:#f0c884;text-decoration:underline;text-underline-offset:.22em}
+.morning-desk .desk h1{margin-bottom:5px}
+.morning-desk .edition-index{
+ background:var(--reading-sheet);border:1px solid var(--reading-rule);border-top:3px solid var(--reading-ink);
+ padding:20px 28px 10px;margin-bottom:24px;
+}
+.morning-desk .edition-index ol{margin-block-start:11px;column-gap:28px}
+.morning-desk .index-heading h2,.morning-desk .section-heading h2{font-family:var(--serif);color:var(--reading-ink);line-height:1.28}
+.morning-desk .index-heading .eyebrow{display:block;margin-block-end:3px}
+.morning-desk .edition-index li a{display:grid;grid-template-columns:2.05rem minmax(0,1fr) auto;gap:.6rem;padding:10px 2px;min-block-size:52px}
+.morning-desk .edition-index .index-number{font-size:15px;font-style:normal;font-weight:700;line-height:1.7}
+.morning-desk .edition-index small{font-size:11px;letter-spacing:.025em;color:var(--reading-accent);margin:0 0 3px}
+.morning-desk .edition-index strong{font-size:16px;color:var(--reading-ink);line-height:1.44;overflow-wrap:anywhere}
+.morning-desk .queue-note{color:var(--reading-muted);line-height:1.55}
+.morning-desk .reading-strip{color:var(--reading-muted);border-color:var(--reading-rule)}
+.morning-desk .news-card{background:var(--reading-sheet);border:1px solid var(--reading-rule);border-top:3px solid var(--reading-accent);border-radius:0 0 5px 5px}
+.morning-desk .news-card h3{line-height:1.37;overflow-wrap:anywhere}
+.morning-desk .news-card .summary,.morning-desk .reading-section p{
+ max-inline-size:42em;color:var(--reading-ink);line-height:1.88;font-size:17px;overflow-wrap:anywhere;
+}
+.morning-desk .news-card .summary{font-weight:550}
+.morning-desk .reading-section{margin-block:22px}
+.morning-desk .reading-section h4{font-size:14px;font-weight:750;color:var(--reading-accent);letter-spacing:.045em;margin-block:0 8px}
+.morning-desk .reading-commentary,.morning-desk .insight{background:#efe4ce;border-left:3px solid var(--reading-accent)}
+.morning-desk .reading-note,.morning-desk .reading-updated,.morning-desk .date-grid,.morning-desk .caveat,.morning-desk .x-status{color:var(--reading-muted)}
+.morning-desk .source-link,.morning-desk .x-status a{
+ display:inline-flex;align-items:center;min-block-size:44px;color:var(--reading-link);
+ text-decoration:underline;text-underline-offset:.22em;border-bottom:0;overflow-wrap:anywhere;
+}
+.morning-desk .rss-button,.morning-desk .read-article{background:var(--reading-accent);color:var(--reading-sheet);min-block-size:44px}
+.morning-desk .subscribe,.morning-desk .archive-button[aria-pressed=true]{background:#efe4ce}
+.morning-desk a:focus-visible,.article-page a:focus-visible,.morning-desk button:focus-visible,
+.morning-desk input:focus-visible,.morning-desk select:focus-visible{
+ outline:2px solid currentColor;outline-offset:3px;
+}
+@media(max-width:700px) {
+ .morning-desk main.wrap{padding-inline:15px}
+ .morning-desk .site-header{padding-inline:15px}
+ .morning-desk .desk-kicker{font-size:11px}
+ .morning-desk .desk-service-head,.morning-desk .arrival{min-height:44px}
+ .morning-desk .edition-index{padding:13px 13px 5px;margin-block-end:17px}
+ .morning-desk .index-heading h2{font-size:23px}
+ .morning-desk .edition-index ol{margin-block-start:9px}
+ .morning-desk .edition-index li a{grid-template-columns:1.6rem minmax(0,1fr) auto;gap:.5rem}
+ .morning-desk .news-card{margin-inline:0;padding:17px 14px 20px}
+ .morning-desk .news-card h3{font-size:clamp(22px,6.6vw,29px);margin-block:11px 13px}
+ .morning-desk .toolbar label{min-inline-size:0}
+ .morning-desk .mobile-dock a{min-inline-size:0;flex:1}
+}
+@media(prefers-reduced-motion:reduce){.morning-desk *,.article-page *{scroll-behavior:auto}}

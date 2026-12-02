@@ -4,6 +4,471 @@
   "timezone": "UTC",
   "issues": [
     {
+      "date": "2026-12-02",
+      "title": "AI 与企业级智能体日报｜2026 年 12 月 2 日",
+      "status": "published",
+      "contentFormat": "inline-reading-v1",
+      "coverage": "新加坡时间 12 月 1 日 08:00 至 12 月 2 日 08:00（不含终点）；查阅宝玉公开 X 镜像、HN 公开 API 和讨论、Reddit 与公开 LinkedIn。收录两篇推荐，无可确认发布日期的 LinkedIn 入选条目，不做热度排名。",
+      "windowStart": "2026-12-01T00:00:00Z",
+      "windowEnd": "2026-12-02T00:00:00Z",
+      "items": [
+        {
+          "id": "amazon-ergo-model-license",
+          "category": "模型与算力",
+          "title": "荐读｜Amazon Ergo：先看许可证，再看成本",
+          "summary": "Bedrock 公布标准价格每百万输入／输出词元 $1／$3；MXFP4 权重下载约 626 GB。",
+          "whyItMatters": "适合做推理选型或对外 MaaS 的团队。",
+          "caveat": "下载体积不等于部署显存；HN、Reddit 是公开讨论而非独立实测。",
+          "sourcePublishedDate": "2026-12-01",
+          "eventDate": null,
+          "verifiedAt": "2026-12-02T00:49:00Z",
+          "verification": "official-source",
+          "xPostUrl": null,
+          "engagement": null,
+          "sources": [
+            {
+              "label": "模型卡的 Evaluations",
+              "url": "https://huggingface.co/Amazon-FMR/Ergo#evaluations",
+              "type": "official"
+            },
+            {
+              "label": "许可证第 3 条",
+              "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+              "type": "official"
+            },
+            {
+              "label": "HN 讨论",
+              "url": "https://news.ycombinator.com/item?id=50718402",
+              "type": "community"
+            },
+            {
+              "label": "Reddit 讨论",
+              "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaa0d8/introducing_amazon_ergo/",
+              "type": "community"
+            }
+          ],
+          "reading": {
+            "background": [
+              "用原始模型卡和许可条款来核对成本比较的前提。"
+            ],
+            "sourceSummary": [
+              "先读模型卡的 Evaluations 和许可证第 3 条。达到协议所述营收门槛的第三方 MaaS 另有要求。[1][2]"
+            ],
+            "commentary": [
+              "荐读约 7 分钟。不要只比词元单价；拿相同任务比每个验收结果的调用、重试和人工复核成本。"
+            ],
+            "updatedAt": "2026-12-02T00:49:00Z"
+          }
+        },
+        {
+          "id": "aws-greenlight-policy-limits",
+          "category": "Enterprise Agentic AI",
+          "title": "荐读｜AWS Greenlight：规则能证明什么，又漏掉什么？",
+          "summary": "规则在智能体之外执行，但依赖建模的工具和事件假设。",
+          "whyItMatters": "适合负责智能体权限与审批的读者。",
+          "caveat": "预览包含悉尼，不含新加坡；公告不是对实际业务控制的验证。",
+          "sourcePublishedDate": "2026-12-01",
+          "eventDate": null,
+          "verifiedAt": "2026-12-02T00:49:00Z",
+          "verification": "official-source",
+          "xPostUrl": null,
+          "engagement": null,
+          "sources": [
+            {
+              "label": "官方限制",
+              "url": "https://docs.aws.amazon.com/greenlight/latest/userguide/limitations.html",
+              "type": "official"
+            },
+            {
+              "label": "预览公告",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+              "type": "official"
+            }
+          ],
+          "reading": {
+            "background": [
+              "应先明确什么动作、什么状态以及哪段历史真正进入规则。"
+            ],
+            "sourceSummary": [
+              "官方限制列出 Strands Box 崩溃后可能丢失近期调用历史，影响依赖历史的次数限制。[1] 公告列出预览区域。[2]"
+            ],
+            "commentary": [
+              "荐读约 6 分钟。先读限制，再看预览公告；以故障恢复中的权限判断检验约束，不直接采信“可证明安全”。"
+            ],
+            "updatedAt": "2026-12-02T00:49:00Z"
+          }
+        },
+        {
+          "id": "executive-briefing",
+          "category": "高管简报",
+          "title": "12 月 2 日高管简报｜深圳政务智能体、浙江海港、联合 FDE 与在轨算力",
+          "summary": "4 条窗口内披露，1 条教育政策补充。",
+          "whyItMatters": "区分试运行、研究采购、联合工程安排和科研节点，再核对实际使用与验收。",
+          "caveat": "主窗口为新加坡时间 12 月 1 日 08:00 至 12 月 2 日 08:00；仅有日期的公告不补造时分。",
+          "sourcePublishedDate": "2026-12-01",
+          "eventDate": null,
+          "verifiedAt": "2026-12-02T00:49:00Z",
+          "verification": "official-source",
+          "xPostUrl": null,
+          "engagement": null,
+          "sources": [
+            {
+              "label": "深圳市政数局",
+              "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_13090642.html",
+              "type": "official"
+            },
+            {
+              "label": "龙岗区",
+              "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_13090443.html",
+              "type": "official"
+            },
+            {
+              "label": "浙江海港采购公告",
+              "url": "https://hgdzzb.nbport.com.cn/sdny_bulletin/2026-12-01/185667.html",
+              "type": "official"
+            },
+            {
+              "label": "OpenAI 联合计划公告",
+              "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+              "type": "official"
+            },
+            {
+              "label": "北京市科委、中关村管委会",
+              "url": "https://www.beijing.gov.cn/ywdt/gzdt/202612/t20261201_4961439.html",
+              "type": "official"
+            },
+            {
+              "label": "教育部通知",
+              "url": "https://hudong.moe.gov.cn/srcsite/A06/jcys_jyzb/202611/t20261126_1459657.html",
+              "type": "official"
+            },
+            {
+              "label": "教育部答记者问",
+              "url": "https://www.moe.gov.cn/jyb_xwfb/s271/202611/t20261130_1460034.html",
+              "type": "official"
+            }
+          ],
+          "reading": {
+            "background": [
+              "AI 交付开始从提供工具转向协助完成业务，但不同公告的成熟度和证据强度有别。"
+            ],
+            "sourceSummary": [
+              "深圳市和龙岗区分别公开两项政务进展。[1][2] 浙江海港披露研究采购。[3] AWS 和 OpenAI 公布联合 FDE。[4] 北京发布在轨试验消息。[5] 教育部公开素养框架。[6][7]"
+            ],
+            "commentary": [
+              "最值得追问的是：业务结果由谁验收，出了异常由谁接手？"
+            ],
+            "updatedAt": "2026-12-02T00:49:00Z"
+          },
+          "article": {
+            "sections": [
+              {
+                "heading": "01｜广东深圳：政务智能体从问答走向办理，龙岗试行内部共建",
+                "paragraphs": [
+                  "12 月 1 日 11:10 和 11:29，深圳市、龙岗区分别披露两项进展。市级在“深小i”既有预约、申报等能力之上发布新架构；区级“龙源平台”自 8 月底试运行，截至 11 月 25 日有 1,182 名注册用户，日活约 200 人，累计自主创建 518 个智能体。两项并非同一系统。",
+                  "为什么重要： 区级试运行显示业务人员开始参与构建，交付方的价值可能转向权限、验收和陪跑。先核对有多少智能体持续使用、谁负责上线和异常回退；创建量不等于在产量，市级新架构不等于全量上线。 [1][2]"
+                ]
+              },
+              {
+                "heading": "02｜浙江海港：港口数智物流大模型研究项目最高限价 200 万元",
+                "paragraphs": [
+                  "12 月 1 日公告，项目编号 ZJHG-FW-2026-477。采购方拟选一家成交单位，要求 2027 年 3 月 31 日前交终稿并完成课题验收。允许联合体，禁止分包转包。磋商文件 12 月 7 日 23:59 截止下载，响应截止 12 月 15 日 09:00，均为新加坡时间。",
+                  "为什么重要： 这是研究采购，不是前一期报道的 155 万元智能体研发成交。判断可复制性前，先看第二章究竟要求报告、可运行原型还是持续服务；公开公告未列明这些交付物。 [3]"
+                ]
+              },
+              {
+                "heading": "03｜全球：AWS 与 OpenAI 宣布联合提供驻场工程支持",
+                "paragraphs": [
+                  "12 月 1 日，OpenAI 公布联合工程计划。AWS、OpenAI 及 OpenAI Deployment Company 的 FDE 将与企业团队协作，在客户自己的 AWS 环境内使用其数据、系统和控制机制推进项目。公告描述了交付安排，未披露标准报价、验收合同或已实现的业务回报。",
+                  "为什么重要： 竞争已不只在模型 API，也在谁能把工作流做进生产环境。比较类似方案时，要求明确三件事：数据边界、业务验收人、交接后的运行责任。客户 AWS 环境不是本地私有化。 [4]"
+                ]
+              },
+              {
+                "heading": "04｜北京：在轨算力试验平台开放科研服务",
+                "paragraphs": [
+                  "12 月 1 日 11:11，北京市科委、中关村管委会披露，“辰光一号”01 星支撑的在轨技术试验平台已上线，并对外开放科研服务；地球大模型引擎 SUICE V0.1 同期亮相。披露的是试验与科研节点，不是规模化商用算力供给。",
+                  "为什么重要： 值得观察哪些任务必须在轨处理，例如先筛选遥感数据再传回地面。判断商业成熟度，还需公开的任务吞吐、端到端时延、可用性与成本数据，不能拿规划规模替代。 [5]"
+                ]
+              },
+              {
+                "heading": "05｜全国：中小学生 AI 素养框架明确分学段目标｜72 小时补充",
+                "paragraphs": [
+                  "教育部办公厅文件落款 11 月 20 日，教育部网站 11 月 30 日公开。框架列出价值观、知识、技能、思维四个维度共 12 项指标，按小学、初中、高中设定不同重点。12 月 1 日地方转载不是新发文，也未新增采购预算。",
+                  "为什么重要： 做课程和平台时，不妨先设计一项能看出学生是否会核查 AI 输出的学习任务，再选工具及资源；不能用账号开通量替代素养评价。 [6][7]"
+                ]
+              },
+              {
+                "heading": "一图看懂｜按公告性质读信号（编辑示意）",
+                "paragraphs": [
+                  "政务试运行 → 看实际使用和异常回退",
+                  "研究采购 → 看第二章与终稿验收",
+                  "联合 FDE → 看生产交接与运维责任",
+                  "在轨科研试验 → 看可复核的任务指标",
+                  "教育指导框架 → 看课程目标与评价证据"
+                ]
+              },
+              {
+                "heading": "今日判断",
+                "paragraphs": [
+                  "深圳政务和 AWS 的共同信号，是 AI 的交付正在从提供工具转向协助完成业务，但两个案例的部署边界不同。港口研究限价不能当作生产合同，试运行数据也不能当作成熟度证明。最值得追问的是：业务结果由谁验收，出了异常由谁接手？"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "trends": {
+        "status": "unavailable",
+        "reason": "定向编辑选读，不以未经核实的社区帖时或互动量排名。",
+        "items": []
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "title": "AI 与企业级智能体日报｜2026 年 12 月 1 日",
+      "status": "published",
+      "contentFormat": "inline-reading-v1",
+      "coverage": "新加坡时间 11 月 30 日 08:00 至 12 月 1 日 08:00（不含终点）。收录 3 条：宝玉公开 X 镜像、Hacker News 公开列表及一手发布、IBM 开放模型。查阅 Reddit 的 LocalLLaMA、MachineLearning 公共页面及公开 LinkedIn 搜索，本次未选入可确认时点且可追溯的独立原帖。非全量关注流，不做热度排名。",
+      "windowStart": "2026-11-30T00:00:00Z",
+      "windowEnd": "2026-12-01T00:00:00Z",
+      "items": [
+        {
+          "id": "granite-docling-v2",
+          "category": "开源模型",
+          "title": "荐读｜IBM Granite Docling V2：文档解析别只测字认得准不准",
+          "summary": "IBM 介绍 Apache 2.0 开放的 500M 和 2B 模型，把页面转换成保留表格结构、位置和阅读顺序的 DocLang。",
+          "whyItMatters": "把批量文档喂给知识库或智能体前，先查有无列错位、脚注串行和表格丢失。",
+          "caveat": "速度与精度来自作者测试，不代表中文扫描件、盖章件或你的硬件；技术报告成稿日期与发布报道日期不同。",
+          "sourcePublishedDate": "2026-11-30",
+          "eventDate": "2026-11-30",
+          "verifiedAt": "2026-12-01T00:02:09.201Z",
+          "verification": "official-source",
+          "xPostUrl": null,
+          "engagement": null,
+          "sources": [
+            {
+              "label": "IBM Granite｜11 月 30 日发布解读",
+              "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+              "type": "official"
+            },
+            {
+              "label": "IBM 研究团队｜技术报告，第 8 节",
+              "url": "https://arxiv.org/pdf/2611.37727#page=12",
+              "type": "official"
+            }
+          ],
+          "reading": {
+            "background": [
+              "同一份表格，即使每个数字都识别正确，列错一列也会让下游智能体得出错误结论。DocLang 把结构和文本一起保留下来。"
+            ],
+            "sourceSummary": [
+              "IBM 的 11 月 30 日文章介绍两款模型；小模型会对密集页面分配更多视觉词元。[1] 技术报告第 8 节说明如何重标注参照数据，以及如何分别给正文、表格和版面打分。[2]"
+            ],
+            "commentary": [
+              "荐读（约 8 分钟）：做文档知识库或采购方案的人先看第 8 节的图 8 和表 5。建议在真实样本上并排测 500M 和 2B，记录漏表、错列和每份通过验收的文档所需人工复核时间。"
+            ],
+            "updatedAt": "2026-12-01T00:02:09.201Z"
+          }
+        },
+        {
+          "id": "aws-quick-collaborative-editors",
+          "category": "Enterprise Agentic AI",
+          "title": "AWS Quick 进军文档、表格和幻灯片：智能体开始在同一个文件里改稿",
+          "summary": "AWS 公布 Quick Docs、Sheets、Slides，展示智能体通过评论、修订建议和企业数据连接与人协作。",
+          "whyItMatters": "看点不是能否生成初稿，而是协作时能否核对改了什么、谁改的、依据在哪里。",
+          "caveat": "厂商演示不是权限隔离实测。Docs 预览通知早于总发布，获准客户 12 月起接入；首批五个区域未列新加坡。Sheets 和 Slides 计划 2027 年 1 月预览。",
+          "sourcePublishedDate": "2026-11-30",
+          "eventDate": "2026-11-30",
+          "verifiedAt": "2026-12-01T00:02:09.201Z",
+          "verification": "official-source",
+          "xPostUrl": null,
+          "engagement": null,
+          "sources": [
+            {
+              "label": "Amazon｜11 月 30 日发布说明",
+              "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+              "type": "official"
+            },
+            {
+              "label": "AWS｜Docs 预览范围",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/",
+              "type": "official"
+            },
+            {
+              "label": "Hacker News｜公开讨论入口",
+              "url": "https://news.ycombinator.com/item?id=50697450",
+              "type": "community"
+            }
+          ],
+          "reading": {
+            "background": [
+              "从聊天框复制答案进文档，通常会把证据和审阅记录留在别处；共同编辑是在同一份文件里检验这些问题。"
+            ],
+            "sourceSummary": [
+              "Amazon 披露智能体可在编辑器内发起或回应评论、提出修订及利用连接的数据来源。[1] AWS 的 Docs 预览通知把申请资格和开通区域另行列出。[2] Hacker News 公开条目指向同一公告，不另计一条新闻。[3]"
+            ],
+            "commentary": [
+              "做企业试点时，检查编辑者无权限访问原始数据时，是否会从草稿、评论或导出文件里间接看到受限值；再测授权撤销后的修订操作。公告没有给出这些用例的实测结论。"
+            ],
+            "updatedAt": "2026-12-01T00:02:09.201Z"
+          }
+        },
+        {
+          "id": "frontier-safety-capability-gates",
+          "category": "AI 治理",
+          "title": "荐读｜前沿 AI 要不要先过安全门槛？两份提案，两种执行路径",
+          "summary": "OpenAI 提出按能力门槛逐级验证防护；Anthropic CEO Dario Amodei 的个人文章主张立法和独立审计。宝玉在 X 对照解读。",
+          "whyItMatters": "两份材料值得对照的不是谁更谨慎，而是谁定门槛、谁能检查、未达标时谁能叫停。",
+          "caveat": "两份都是提案，不是已经生效的标准或法规；关于内部训练进度是公司自述。X 内容只经公开镜像读取。",
+          "sourcePublishedDate": "2026-11-30",
+          "eventDate": "2026-11-30",
+          "verifiedAt": "2026-12-01T00:02:09.201Z",
+          "verification": "x-mirror",
+          "xPostUrl": "https://x.com/dotey/status/2127524628121715013",
+          "engagement": null,
+          "sources": [
+            {
+              "label": "OpenAI｜People must remain in control of the future",
+              "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+              "type": "official"
+            },
+            {
+              "label": "Dario Amodei｜We Must Pace the Frontier, Part 2",
+              "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+              "type": "official"
+            },
+            {
+              "label": "宝玉｜X 公开镜像与讨论",
+              "url": "https://www.teapaw.org/dotey/status/2127524628121715013",
+              "type": "mirror"
+            }
+          ],
+          "reading": {
+            "background": [
+              "能力门槛是指模型发展到某一阶段，要先证明相应防护有效，再继续推进。具体认定和执行仍有争议。"
+            ],
+            "sourceSummary": [
+              "OpenAI 把可监测性作为第一道门槛的重点，并建议将困惑度与其他评估结合，作为划分门槛的参考。[1] Amodei 的个人文章提出立法原则，包括风险评估与独立审计。[2] 宝玉的对照帖于新加坡时间 12 月 1 日 06:06 出现在可读公开镜像中，镜像时间仅精确到分钟。[3]"
+            ],
+            "commentary": [
+              "荐读（约 6 分钟，选读）：先看 OpenAI 的两条原则，再对读 Amodei 的「Proposed Principles for AI Legislation」。重点判断谁能获取检验所需信息，以及没有可执行的处置权限时，门槛是否真的有效。"
+            ],
+            "updatedAt": "2026-12-01T00:02:09.201Z"
+          },
+          "sourcePublishedAt": "2026-11-30T22:06:00Z",
+          "timestampBasis": "public_mirror_minute_precision"
+        },
+        {
+          "id": "executive-briefing",
+          "category": "高管简报",
+          "title": "12 月 1 日高管简报｜按量结算的词元合同、港口智能体与南山词元券",
+          "summary": "2 条新进展及 1 条存量提醒：中软国际披露用量结算合同，宁波公布港口数据分析智能体中标结果，深圳南山代发申请临近截止。",
+          "whyItMatters": "分别核对可计费调用、研发验收与补贴垫资，不把合同估算、采购结果和现金到账混为一谈。",
+          "caveat": "新加坡时间 11 月 30 日 08:00 至 12 月 1 日 08:00 为要闻窗口；宁波公告仅有日期；南山为 11 月 27 日存量事项。未把只能找到转载的采购列为要闻。",
+          "sourcePublishedDate": "2026-11-30",
+          "eventDate": null,
+          "verifiedAt": "2026-12-01T01:04:27.317Z",
+          "verification": "official-source",
+          "xPostUrl": null,
+          "engagement": null,
+          "sources": [
+            {
+              "label": "港交所｜中软国际自愿公告，第 2 页",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000941.pdf#page=2",
+              "type": "official"
+            },
+            {
+              "label": "浙江海港｜11 月 30 日中标结果",
+              "url": "https://hgdzzb.nbport.com.cn/sdny_resultBulletin/2026-11-30/185185.html",
+              "type": "official"
+            },
+            {
+              "label": "浙江海港｜此前候选人公示",
+              "url": "https://hgdzzb.nbport.com.cn/sdny_winningperson/2026-11-23/184404.html",
+              "type": "official"
+            },
+            {
+              "label": "深圳市南山区科创局｜算力（词元）券代发遴选",
+              "url": "https://www.szns.gov.cn/nsqkcj/gkmlpt/content/13/13084/post_13084925.html",
+              "type": "official"
+            }
+          ],
+          "reading": {
+            "background": [
+              "同样与 AI 用量有关，商业合同、中标项目和政策补贴是三种不同交易。"
+            ],
+            "sourceSummary": [
+              "中软国际披露按实际词元使用结算及接入、调度服务。[1] 浙江海港发布 155 万元的正式中标结果。[2][3] 深圳南山的代发申请另有截止时间和垫资要求。[4]"
+            ],
+            "commentary": [
+              "单笔公告不构成通用价格；管理上分别检查账单归属、验收口径与现金回笼。"
+            ],
+            "updatedAt": "2026-12-01T01:04:27.317Z"
+          },
+          "article": {
+            "sections": [
+              {
+                "heading": "01｜中软国际：约 3.4 亿元年度词元合同，按实际用量结算",
+                "paragraphs": [
+                  "11 月 30 日 17:51（新加坡时间）披露。中软国际称，已向一家未具名的国内云服务商签订年度模型词元订阅合同。公告列出约 67 万亿词元、约 3.4 亿元含税金额，服务还涉及定制 API 接入与流量调度。按实际用量结算；两项数字相除约 5.07 元／百万词元，只是算术比值，不是合同费率。[1]",
+                  "为什么重要：云渠道采购的并不只是模型调用，还包括接入和调度。建议用一张样例账单查清计费范围、失败重试归属、对账和开票主体。上游模型方、买方身份、保底、回款及毛利未披露。"
+                ]
+              },
+              {
+                "heading": "02｜浙江宁波：港口数据分析智能体研发公布中标结果",
+                "paragraphs": [
+                  "浙江海港采购平台在 11 月 30 日公布，宁波航运交易所港口数据分析智能体研发项目（ZJHG-FW-2026-437）由杭州星喆科技有限公司中标，金额 155 万元。11 月 24–26 日公示的成交候选人和金额相同，本次新增的是正式结果公告，不是新的报价或上线声明。[2][3]",
+                  "为什么重要：有可核对的行业智能体采购结果，可作为相近任务的立项参考。不要将总价折成通用报价；继续关注数据权限、验收和后续运维是否单独计费。签约、上线、验收及回款未核验。"
+                ]
+              },
+              {
+                "heading": "存量提醒｜广东深圳南山：算力（词元）券代发遴选 12 月 3 日 18:00 截止",
+                "paragraphs": [
+                  "11 月 27 日原公告；不计入当日新要闻。代发机构须在南山实际经营，具备计量、结算等能力，免费提供技术服务和平台使用；需先向云厂商垫付，再不定期申请核销。公告未给出固定核销周期、承诺交易量或收入。先区分申请代发与作为云供给方参与，再核算垫资周期和不能核销的风险。[4]"
+                ]
+              },
+              {
+                "heading": "今日判断",
+                "paragraphs": [
+                  "企业 AI 的采购对象开始分化：有的采购可结算的模型用量及运营能力，有的采购具体业务智能体的研发交付。补贴代发则是另一种职责，可能占用现金但不等于采购收入。评估这三类机会时，分别看计费对账、业务验收与资金退出条件，不能把公告金额直接换算成收入或单价。"
+                ]
+              }
+            ],
+            "visuals": [
+              {
+                "kind": "briefing",
+                "afterSection": 0,
+                "title": "三个经营问题：计费、验收、垫资",
+                "caption": "原创示意｜根据港交所披露、浙江海港公告及南山区科创局通知整理，不作金额横向比较。",
+                "cards": [
+                  {
+                    "label": "词元合同",
+                    "headline": "按实际用量",
+                    "text": "披露金额不等于已确认收入；核对有效调用和对账规则。"
+                  },
+                  {
+                    "label": "智能体研发",
+                    "headline": "155 万元中标",
+                    "text": "结果公告不等于上线；核对数据范围和验收。"
+                  },
+                  {
+                    "label": "南山代发",
+                    "headline": "先垫付再申请核销",
+                    "text": "12 月 3 日 18:00 截止；核销周期未披露。"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "trends": {
+        "status": "unavailable",
+        "reason": "仅作定向编辑取样，缺少统一范围、时间和互动计量。",
+        "items": []
+      }
+    },
+    {
       "date": "2026-11-30",
       "title": "AI 与企业级智能体日报｜2026 年 11 月 30 日",
       "status": "published",

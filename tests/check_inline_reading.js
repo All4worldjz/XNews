@@ -21,13 +21,14 @@ const context = {document: {getElementById: node}, URL, URLSearchParams, Date: c
 vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../app.js'), 'utf8'), context);
 setImmediate(() => {
   assert.equal(fetchRequest.options?.cache, 'no-cache', 'news data must revalidate after deployment');
-  assert.ok(fetchRequest.url.includes('v=morning-desk-v1'), 'new data format needs a fresh cache key');
-  assert.match(node('desk-date').textContent, /2099.*02.*02/, 'desk date is Beijing today');
+  assert.ok(fetchRequest.url.includes('v=reference-editorial-v2'), 'new data format needs a fresh cache key');
+  assert.match(node('desk-date').textContent, /2099.*02.*02/, 'desk date rolls over at midnight in Singapore');
+  assert.match(node('desk-date').textContent, /新加坡时间/, 'desk labels Singapore time');
   assert.match(node('desk-status').innerHTML, /高管简报[\s\S]*今日未到站/, 'older executive edition is not the current edition');
   assert.match(node('desk-status').innerHTML, /AI 日报[\s\S]*今日已到站/, 'same-day AI edition is delivered');
   assert.match(node('edition-links').innerHTML, new RegExp(item.id), 'real issue stories in reading queue');
   const index = fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8');
-  assert.ok(index.includes('app.js?v=morning-desk-v1'), 'new renderer needs a fresh cache key');
+  assert.ok(index.includes('app.js?v=reference-editorial-v2'), 'new renderer needs a fresh cache key');
   const html = node('articles').innerHTML;
   assert.ok(html.includes('先看懂背景'), 'background must render inside the card');
   assert.ok(html.includes('原文要点 · 中文整理'), 'source summary must render inside the card');
